@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+journal_report.html
+# свои данные и сделки не выкладываем
+*.csv
+*.json
+.env
